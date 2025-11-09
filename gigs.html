@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNIFIED | All Gigs</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* --- ADDITIONAL STYLES FOR GIGS PAGE --- */
+
+    .gig-header {
+      background-color: #4338ca;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .gig-header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .gig-header p {
+      font-size: 18px;
+      color: #f3f4f6;
+    }
+
+    .gig-list {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .gig-card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gig-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .gig-card h3 {
+      color: #4338ca;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .gig-card p {
+      color: #444;
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .gig-card span {
+      display: block;
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+
+    .budget {
+      font-weight: bold;
+      color: #16a34a;
+      margin-bottom: 15px;
+    }
+
+    .gig-card button {
+      background-color: #4338ca;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .gig-card button:hover {
+      background-color: #3730a3;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin: 30px auto;
+      background: #fde047;
+      color: #1e1b4b;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: #facc15;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo-title">
+      <img src="unified.jpg" alt="UNIFIED Logo">
+      <h1>UNIFIED</h1>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#team">Team</a>
+    </nav>
+  </header>
+
+  <!-- GIG HEADER -->
+  <section class="gig-header">
+    <h1>All Available Gigs</h1>
+    <p>Browse through all current campus gigs — design, tutoring, coding, and more!</p>
+  </section>
+
+  <!-- GIG LIST -->
+  <section class="gig-list">
+    <div class="gig-card">
+      <h3>Poster Design for Tech Fest</h3>
+      <p>Need a creative designer for our annual tech fest poster. Should be delivered within 3 days.</p>
+      <span>Posted by: Kartik Dhiman</span>
+      <p class="budget">Budget: ₹500</p>
+      <button>Apply Now</button>
+    </div>
+
+    <div class="gig-card">
+      <h3>Python Coding Assistance</h3>
+      <p>Looking for someone to help debug and improve a Python project on data visualization.</p>
+      <span>Posted by: Aditya Mishra</span>
+      <p class="budget">Budget: ₹800</p>
+      <button>Apply Now</button>
+    </div>
+
+    <div class="gig-card">
+      <h3>Tutoring in C Programming</h3>
+      <p>Need a tutor for 2 hours to explain basic C language topics. Beginners preferred.</p>
+      <span>Posted by: Saiaansh Salaria</span>
+      <p class="budget">Budget: ₹300</p>
+      <button>Apply Now</button>
+    </div>
+
+    <div class="gig-card">
+      <h3>Video Editing for Event</h3>
+      <p>Need a short highlight video for the university cultural fest. Clips will be provided.</p>
+      <span>Posted by: Aditya Kumar</span>
+      <p class="budget">Budget: ₹700</p>
+      <button>Apply Now</button>
+    </div>
+
+    <div class="gig-card">
+      <h3>Poster Creation for Robotics Club</h3>
+      <p>Create an engaging poster for our robotics competition. Should include dates and sponsors.</p>
+      <span>Posted by: Sushank Kataria</span>
+      <p class="budget">Budget: ₹400</p>
+      <button>Apply Now</button>
+    </div>
+
+    <div class="gig-card">
+      <h3>Website Assistance</h3>
+      <p>Need help improving the front-end of our club website using HTML & CSS.</p>
+      <span>Posted by: Sanidhya Soni</span>
+      <p class="budget">Budget: ₹1000</p>
+      <button>Apply Now</button>
+    </div>
+    <!-- Extra Gigs -->
+
+<div class="gig-card">
+  <h3>Canva Poster for Cultural Fest</h3>
+  <p>Looking for a creative student to design a poster using Canva for the upcoming Cultural Fest. Should include event details and sponsors.</p>
+  <span>Posted by: Priya Verma</span>
+  <p class="budget">Budget: ₹400</p>
+  <button>Apply Now</button>
+</div>
+
+<div class="gig-card">
+  <h3>Java Project Debugging</h3>
+  <p>Need someone to fix a few bugs in a Java program for a class project. Must understand basic OOP concepts.</p>
+  <span>Posted by: Rahul Singh</span>
+  <p class="budget">Budget: ₹600</p>
+  <button>Apply Now</button>
+</div>
+
+<div class="gig-card">
+  <h3>Photography for College Event</h3>
+  <p>Need a student photographer to cover the annual cultural fest. DSLR preferred, but mobile photography skills also welcome.</p>
+  <span>Posted by: Anjali Sharma</span>
+  <p class="budget">Budget: ₹800</p>
+  <button>Apply Now</button>
+</div>
+
+<div class="gig-card">
+  <h3>Excel Data Entry for Survey</h3>
+  <p>Looking for someone to enter and organize survey data into Excel sheets. Around 300 entries.</p>
+  <span>Posted by: Amit Kumar</span>
+  <p class="budget">Budget: ₹350</p>
+  <button>Apply Now</button>
+</div>
+
+<div class="gig-card">
+  <h3>Logo Design for Robotics Club</h3>
+  <p>Create a modern logo for the Robotics Club that represents innovation and teamwork. Submission in PNG format.</p>
+  <span>Posted by: Riya Patel</span>
+  <p class="budget">Budget: ₹500</p>
+  <button>Apply Now</button>
+</div>
+
+<div class="gig-card">
+  <h3>Video Editing for College Project</h3>
+  <p>Short educational video editing (under 3 minutes). Background music and transitions required.</p>
+  <span>Posted by: Arjun Mehta</span>
+  <p class="budget">Budget: ₹700</p>
+  <button>Apply Now</button>
+</div>
+
+<div class="gig-card">
+  <h3>Research Paper Formatting</h3>
+  <p>Need help formatting a research paper according to IEEE format. Should know proper citations and structure.</p>
+  <span>Posted by: Sneha Gupta</span>
+  <p class="budget">Budget: ₹450</p>
+  <button>Apply Now</button>
+</div>
+
+<div class="gig-card">
+  <h3>HTML Website for Student Club</h3>
+  <p>Need a simple HTML & CSS-based website for a student club. Should have Home, About, and Contact pages.</p>
+  <span>Posted by: Karan Thakur</span>
+  <p class="budget">Budget: ₹1200</p>
+  <button>Apply Now</button>
+</div>
+
+<div class="gig-card">
+  <h3>Poster Translation (English to Hindi)</h3>
+  <p>Translate event details from English to Hindi and prepare a bilingual poster for the Student Activity Center.</p>
+  <span>Posted by: Neha Joshi</span>
+  <p class="budget">Budget: ₹300</p>
+  <button>Apply Now</button>
+</div>
+
+<div class="gig-card">
+  <h3>Content Writing for Club Blog</h3>
+  <p>Looking for a writer to create 2 blog posts (500 words each) about technology and innovation in campus life.</p>
+  <span>Posted by: Abhishek Rao</span>
+  <p class="budget">Budget: ₹600</p>
+  <button>Apply Now</button>
+</div>
+
+  </section>
+
+  <div style="text-align:center;">
+    <a href="index.html" class="back-btn">← Back to Home</a>
+  </div>
+
+  <footer>
+    <p>© 2025 UNIFIED | Let’s Build, Create & Earn Together</p>
+  </footer>
+
+  <!-- LOGIN MODAL -->
+<div id="loginModal">
+  <div class="modal-content">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button id="submitLogin">Login</button>
+    <div class="close-btn" id="closeModal">Close</div>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>
